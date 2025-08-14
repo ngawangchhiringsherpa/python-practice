@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trek Booking - Ngawang Chhiring Sherpa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Ngawang Chhiring Sherpa</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="trek-booking.html">Trek Booking</a>
+        <a href="gear-rental.html">Gear Rentals</a>
+        <a href="upcoming-trek.html">Upcoming Treks</a>
+    </nav>
+    <main>
+        <section id="trek-booking">
+            <h2>Trek Booking</h2>
+            <form id="booking-form">
+                <label for="trek">Choose a trek:</label>
+                <select id="trek" name="trek">
+                    <option value="everest-base-camp">Everest Base Camp</option>
+                    <option value="annapurna-circuit">Annapurna Circuit</option>
+                    <option value="langtang-valley">Langtang Valley</option>
+                </select>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
